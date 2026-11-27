@@ -1,0 +1,43 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Experiment outputs and large generated artifacts
+checkpoints/
+artifacts/
+log/
+logs/
+outputs/
+artifacts/**/*.npz
+artifacts/**/*.pt
+artifacts/**/*.pth
+*.log
+*.pt
+*.pth
+*.ckpt
+wandb/
+
+# Downloaded data
+data/xtraffic/Alameda/
+data/xtraffic/Contra_Costa/
+data/xtraffic/Orange/
+
+# Local archives
+*.zip
+*.tar
+*.tar.gz
